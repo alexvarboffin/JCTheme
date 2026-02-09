@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="material_theme_prefs" translatable="false">Material Theme Preferences</string>
+    <string name="settings">Настройки</string>
+    <string name="theme">Оформление</string>
+    <string name="choose_theme">Выбор темы</string>
+    <string name="system_default">Системная</string>
+    <string name="light">Светлая</string>
+    <string name="dark">Тёмная</string>
+    <string name="cancel">Отмена</string>
+    <string name="set_by_battery_saver">Автоматически</string>
+    <string name="error_title">Ошибка</string>
+    <string name="ok">OK</string>
+    <string name="material_design_version">Версия Material Design</string>
+    <string name="switch_to_material_design_3">Переключить на Material Design 3</string>
+    
+    <!-- Новые строки для экрана настроек -->
+    <string name="dynamic_theme">Динамическая тема</string>
+    <string name="dynamic_theme_summary">Использовать цвета системы и обоев</string>
+    <string name="dynamic_theme_enabled">Включено</string>
+    <string name="dynamic_theme_disabled">Выключено</string>
+    <string name="dynamic_theme_dialog_text">Цвета интерфейса будут подстраиваться под системные цвета и обои.</string>
+    
+    <string name="contrast">Контрастность</string>
+    <string name="contrast_normal">Обычная</string>
+    <string name="contrast_medium">Средняя</string>
+    <string name="contrast_high">Высокая</string>
+    <string name="contrast_system">Как в системе</string>
+    <string name="contrast_unavailable">Недоступно при динамической теме</string>
+    <string name="contrast_dialog_title">Выберите уровень контрастности</string>
+    
+    <string name="notifications">Уведомления</string>
+    <string name="notifications_summary">Настройка оповещений</string>
+</resources>
