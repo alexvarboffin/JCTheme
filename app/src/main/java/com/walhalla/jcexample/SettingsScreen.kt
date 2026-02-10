@@ -89,12 +89,12 @@ fun SettingsScreen(onBack: () -> Unit = {}, actions: @Composable RowScope.() -> 
                 onClick = { contrastDialog = true }
             )
 
-            SettingsItem(
-                title = stringResource(R.string.notifications),
-                description = stringResource(R.string.notifications_summary),
-                icon = Icons.Default.Notifications,
-                onClick = { }
-            )
+//            SettingsItem(
+//                title = stringResource(R.string.notifications),
+//                description = stringResource(R.string.notifications_summary),
+//                icon = Icons.Default.Notifications,
+//                onClick = { }
+//            )
         }
     }
 

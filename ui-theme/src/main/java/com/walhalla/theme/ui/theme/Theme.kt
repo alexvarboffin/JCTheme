@@ -371,7 +371,7 @@ fun AppTheme(
             content = {
                 content(PreferableMaterialTheme)
             },
-            typography = Typography()
+            typography = AppTypography
         )
     }
 }
